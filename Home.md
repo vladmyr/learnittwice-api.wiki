@@ -5,4 +5,4 @@ Welcome to the **learnittwice-api** wiki!
 - Database layer
   - General information
   - Postgres
-  - Neo4j
+  - [Neo4j](https://github.com/vladmyr/learnittwice-api/wiki/Neo4j)
