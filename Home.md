@@ -1,6 +1,6 @@
 Welcome to the **learnittwice-api** wiki!
 
-# Table of contents
+## Table of contents
 
 - Database layer
   - General information
