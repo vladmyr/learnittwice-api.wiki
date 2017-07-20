@@ -1,4 +1,4 @@
-Welcome to the learnittwice-api wiki!
+Welcome to the **learnittwice-api** wiki!
 
 # Table of contents
 
